@@ -1,11 +1,11 @@
-package app.shinoneku.patches.framerate
+package app.dimen.patches.shinoneku.framerate
 
+import app.dimen.patches.shinoneku.shared.Constants.COMPATIBILITY_SHINONEKU
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.intOption
 import app.morphe.patcher.patch.listApkEntries
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.resourceFile
-import app.shinoneku.patches.shared.Constants.COMPATIBILITY_SHINONEKU
 import java.io.RandomAccessFile
 import java.nio.ByteBuffer
 import java.nio.ByteOrder

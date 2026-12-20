@@ -10,17 +10,17 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.shinoneku"
+group = "app.dimen"
 
 patches {
     about {
-        name = "Shinoneku Patches"
-        description = "Frame rate unlock (60/120 FPS) for シノネク (jp.hpgames.Nexus)"
-        source = "local"
-        author = "na"
-        contact = "na"
-        website = "na"
-        license = "GPLv3"
+        name = "dimen"
+        description = "Patches for games, for use with Morphe"
+        source = "git@github.com:koonplo/dimen.git"
+        author = "koonplo"
+        contact = "https://github.com/koonplo/dimen/issues"
+        website = "https://github.com/koonplo/dimen"
+        license = "GNU General Public License v3.0, with additional GPL section 7 requirements"
     }
 }
 

@@ -1,4 +1,4 @@
-package app.shinoneku.patches.shared
+package app.dimen.patches.shinoneku.shared
 
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility

@@ -1,1 +1,1 @@
-// Root build configuration for shinoneku-patches
+// Root build configuration for dimen

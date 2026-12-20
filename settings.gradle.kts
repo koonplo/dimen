@@ -1,4 +1,4 @@
-rootProject.name = "shinoneku-patches"
+rootProject.name = "dimen"
 
 pluginManagement {
     repositories {
