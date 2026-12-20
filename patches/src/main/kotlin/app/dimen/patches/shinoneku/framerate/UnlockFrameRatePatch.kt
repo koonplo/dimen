@@ -125,7 +125,7 @@ val unlockFrameRatePatch = patch(
 
     val targetFrameRate by intOption(
         key = "targetFrameRate",
-        default = 120,
+        default = 60,
         values = mapOf(
             "60 FPS" to 60,
             "120 FPS" to 120,

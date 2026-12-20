@@ -58,7 +58,7 @@ add it to Morphe Manager as a local source, or apply it with
 
 | Game | Patch | Description | Option |
 |---|---|---|---|
-| シノネク 1.1.0 | Unlock frame rate | Raises the game's fixed 30 FPS limit to the selected frame rate. | Target frame rate: 60 FPS or 120 FPS (default 120) |
+| シノネク 1.1.0 | Unlock frame rate | Raises the game's fixed 30 FPS limit to the selected frame rate. | Target frame rate: 60 FPS (default) or 120 FPS |
 
 <!-- PATCHES_END -->
 
