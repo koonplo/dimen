@@ -53,13 +53,11 @@ add it to Morphe Manager as a local source, or apply it with
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/koonplo/dimen/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-<!-- This section is regenerated when release.yml creates a new release. Do not edit it by hand. -->
-
-| Game | Patch | Description | Option |
-|---|---|---|---|
-| シノネク 1.1.0 | Unlock frame rate | Raises the game's fixed 30 FPS limit to the selected frame rate. | Target frame rate: 60 FPS (default) or 120 FPS |
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**シノネク**](PATCHES.md#シノネク-jphpgamesnexus) | 1 | `1.1.0` | [`jp.hpgames.Nexus`](https://play.google.com/store/apps/details?id=jp.hpgames.Nexus) |
 <!-- PATCHES_END -->
 
 ## 🛠️ Building locally
