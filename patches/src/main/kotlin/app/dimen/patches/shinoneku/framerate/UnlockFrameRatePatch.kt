@@ -34,9 +34,9 @@ private fun movzW0(value: Int) = MOVZ_W0 or (value shl 5)
 
 /**
  * The game's only write to `UnityEngine.Application.targetFrameRate` is in
- * `Neon.GraphicOption.CalculateCurrentFrameRate` (RVA 0x67DBA24 in 1.1.0). It runs at startup
- * (`[RuntimeInitializeOnLoadMethod] GraphicOption.InitializeOnLoad`) and passes
- * `GraphicOption._targetFrameRate`, which the constructor hard-codes to 30.
+ * `Neon.GraphicOption.CalculateCurrentFrameRate` (RVA 0x67DBA24 in 1.1.0, Unity 6000.3.23f1).
+ * It runs at startup (`[RuntimeInitializeOnLoadMethod] GraphicOption.InitializeOnLoad`) and
+ * passes `GraphicOption._targetFrameRate`, which the constructor hard-codes to 30.
  *
  * `null` marks [PATCHED_INDEX], the `mov w0, w20` that is replaced with `movz w0, #fps`.
  */
@@ -152,7 +152,8 @@ val unlockFrameRatePatch = patch(
                 val matches = file.findAll()
                 matches.singleOrNull() ?: throw PatchException(
                     if (matches.isEmpty()) {
-                        "GraphicOption.CalculateCurrentFrameRate was not found in $LIBIL2CPP. This app version is not supported."
+                        "GraphicOption.CalculateCurrentFrameRate was not found in $LIBIL2CPP. " +
+                            "This app version is not supported (built for Unity 6000.3.23f1)."
                     } else {
                         "GraphicOption.CalculateCurrentFrameRate matched more than once in $LIBIL2CPP. This app version is not supported."
                     }

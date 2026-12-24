@@ -9,7 +9,7 @@ Patches for games, for use with [Morphe](https://morphe.software).
 シノネク runs at a fixed 30 FPS. The **Unlock frame rate** patch raises that limit to **60 or 120 FPS**.
 You choose the frame rate when you select the patch in Morphe Manager.
 
-- **Supported version:** 1.1.0, arm64-v8a.
+- **Supported version:** Any version on Unity 6000.3.23f1, arm64-v8a (tested on 1.1.0–1.2.0).
 - **120 FPS needs a 120 Hz display.** On a 60 Hz screen, choose 60 FPS.
 - Higher frame rates use more battery and can make the device run warmer.
 - Some animations may have been made with 30 FPS in mind. If something plays at the wrong speed,
@@ -21,8 +21,8 @@ You choose the frame rate when you select the patch in Morphe Manager.
 The game sets its frame rate in one place, `Neon.GraphicOption.CalculateCurrentFrameRate`, which
 passes 30 to `Application.targetFrameRate`. The patch replaces that one instruction in
 `lib/arm64-v8a/libil2cpp.so` with the frame rate you chose. Before it writes anything, it checks the
-surrounding instructions, so on any other game version it stops with an error instead of changing
-the wrong code.
+surrounding instructions, so if a game or Unity engine update changes that code it stops with an
+error instead of changing the wrong bytes.
 
 </details>
 

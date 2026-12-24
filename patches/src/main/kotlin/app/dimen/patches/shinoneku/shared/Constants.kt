@@ -8,8 +8,12 @@ object Constants {
         name = "シノネク", // Launcher label (@string/app_name_launcher).
         packageName = "jp.hpgames.Nexus",
         targets = listOf(
-            // Version the native offsets were taken from (versionCode 572790).
-            AppTarget(version = "1.1.0"),
+            // Any version; relies on AArch64 instruction matching (tested on 1.1.0–1.2.0, Unity 6000.3.23f1).
+            AppTarget(
+                version = null,
+                versionCodes = null,
+                description = "Tested on 1.1.0–1.2.0 (Unity 6000.3.23f1).",
+            ),
         ),
     )
 }
