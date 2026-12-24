@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/koonplo/dimen/compare/v1.0.0...v1.0.1) (2026-12-24)
+
+### 🚀 Updated App Support
+
+* Support any シノネク version on Unity 6000.3.23f1 ([26008b3](https://github.com/koonplo/dimen/commit/26008b3d8135f95169d32c6710b5b17d3b58ba7a))
+
 ## 1.0.0 (2026-12-23)
 
 ### ✨ New Features
