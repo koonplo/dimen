@@ -26,6 +26,29 @@ error instead of changing the wrong bytes.
 
 </details>
 
+### デレステ (`jp.co.bandainamcoent.BNEI0242`)
+
+デレステ caps menus, Photo Studio, and some MVs at 30 FPS (60 FPS in Live), downscales rendering
+resolution on high-DPI displays, and adds 16:9 / 3:4 letterboxing on ultrawide and tall screens.
+
+- **Unlock frame rate:** Raises `Application.targetFrameRate` globally to **60, 90, 120, or 144 FPS**
+  and updates Photo Studio's `CySpring` attenuation target FPS to match.
+- **High resolution:** Unlocks native rendering resolution across 3D Live, MV, classic Photo Studio
+  (with **1x, 1.5x, or 2x** scale), and Starlight Spot (Photo Studio Re, Live VR, and 3D Spot
+  scenes), forces GPU quality Level 4 and 3D Rich support, enables the High Resolution UI option,
+  and optionally removes letterboxing and the 1280px menu cap.
+- **Supported version:** arm64-v8a on Unity 2022.3 (tested on 11.7.0, Unity 2022.3.62f2).
+
+<details>
+<summary>How it works</summary>
+
+Both patches modify `lib/arm64-v8a/libil2cpp.so` using AArch64 instruction signature matching and
+ELF `.rodata` verification (with fast known-offset checks for 11.7.0 and a single-pass streaming
+fallback scan for future updates). If a game or engine update changes a function's layout, the patch
+stops with an error instead of writing to the wrong offset.
+
+</details>
+
 ## 📲 How to use these patches
 
 Click the button below, or add this repo URL to Morphe Manager as a patch source by hand:
@@ -53,11 +76,12 @@ add it to Morphe Manager as a local source, or apply it with
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/koonplo/dimen/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0-dev.1](https://github.com/koonplo/dimen/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**シノネク**](PATCHES.md#シノネク-jphpgamesnexus) | 3 | — | [`jp.hpgames.Nexus`](https://play.google.com/store/apps/details?id=jp.hpgames.Nexus) |
+| 2 | [**デレステ**](PATCHES.md#デレステ-jpcobandainamcoentbnei0242) | 2 | — | [`jp.co.bandainamcoent.BNEI0242`](https://play.google.com/store/apps/details?id=jp.co.bandainamcoent.BNEI0242) |
 <!-- PATCHES_END -->
 
 ## 🛠️ Building locally

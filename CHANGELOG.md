@@ -1,3 +1,9 @@
+## [1.2.0-dev.1](https://github.com/koonplo/dimen/compare/v1.1.0...v1.2.0-dev.1) (2026-12-29)
+
+### ✨ New Features
+
+* **deresute:** add Unlock frame rate and High resolution patches ([7c381bc](https://github.com/koonplo/dimen/commit/7c381bc0016c6f1d921a20473d66115cd38c04e0))
+
 ## [1.1.0](https://github.com/koonplo/dimen/compare/v1.0.1...v1.1.0) (2026-12-25)
 
 ### ✨ New Features
