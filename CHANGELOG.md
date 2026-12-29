@@ -1,3 +1,9 @@
+## [1.3.0-dev.1](https://github.com/koonplo/dimen/compare/v1.2.0...v1.3.0-dev.1) (2026-12-29)
+
+### ✨ New Features
+
+* **deresute:** add Change App Icon, Clone App, and Change App Name patch ([c2e8331](https://github.com/koonplo/dimen/commit/c2e8331b34a1c11bb48ba2e81e3c3bc400a0575e))
+
 ## [1.2.0](https://github.com/koonplo/dimen/compare/v1.1.0...v1.2.0) (2026-12-29)
 
 ### ✨ New Features
